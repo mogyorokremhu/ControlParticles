@@ -9,7 +9,7 @@ import net.minecraft.network.chat.Component;
 
 public class WalkingScreen extends BaseScreen {
 	public WalkingScreen(Screen last, Options options) {
-		super(last, options, "Walking, breaking & blocks");
+		super(last, options, "Walking, falling & blocks");
 	}
 
 	@Override
@@ -19,6 +19,9 @@ public class WalkingScreen extends BaseScreen {
 			settings().walking, v -> settings().walking = v));
 		list.addBig(CycleButton.builder(WalkingStyle::text, settings().walkingStyle).withValues(WalkingStyle.values())
 			.create(Component.literal("Walking particle style"), (b, v) -> settings().walkingStyle = v));
+		list.addHeader(Component.literal("Falling"));
+		list.addBig(visibility("Fall landing particles", "The block dust that bursts out when something lands from a fall.",
+			settings().fallParticles, v -> settings().fallParticles = v));
 		list.addHeader(Component.literal("Blocks"));
 		list.addBig(visibility("Block breaking particles", "Debris when a block is broken.",
 			settings().blockBreaking, v -> settings().blockBreaking = v));

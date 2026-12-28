@@ -36,6 +36,13 @@ public final class Presets {
 		perf.rainStreaks = Visibility.REDUCED;
 		perf.snowStreaks = Visibility.REDUCED;
 		perf.blockBreaking = Visibility.REDUCED;
+		perf.fallParticles = Visibility.REDUCED;
+		perf.maceSlam = Visibility.REDUCED;
+
+		Settings mace = make("No Mace Effects", "Hides the mace slam ring, the wind burst gusts and fall dust.");
+		mace.fallParticles = Visibility.HIDE;
+		mace.maceSlam = Visibility.HIDE;
+		mace.maceWindBurst = Visibility.HIDE;
 
 		Settings weather = make("No Weather Clutter", "Rain and snow streaks and rain splashes gone.");
 		hide(weather, Visibility.HIDE, "rain_splash");
@@ -51,6 +58,8 @@ public final class Presets {
 		hide(calm, Visibility.HIDE, "potion_swirls", "rain_splash", "ambient", "drips", "mob_poof", "emotes", "damage_hearts");
 		hide(calm, Visibility.REDUCED, "fire_smoke", "block_dust", "water", "crits", "sweep");
 		calm.walking = Visibility.HIDE;
+		calm.fallParticles = Visibility.HIDE;
+		calm.maceSlam = Visibility.REDUCED;
 		calm.rainStreaks = Visibility.REDUCED;
 		calm.snowStreaks = Visibility.REDUCED;
 
@@ -62,6 +71,9 @@ public final class Presets {
 			minimal.effectGroups.put(g.id(), Visibility.HIDE);
 		}
 		minimal.walking = Visibility.HIDE;
+		minimal.fallParticles = Visibility.HIDE;
+		minimal.maceSlam = Visibility.HIDE;
+		minimal.maceWindBurst = Visibility.HIDE;
 		minimal.blockHitting = Visibility.HIDE;
 		minimal.rainStreaks = Visibility.HIDE;
 		minimal.snowStreaks = Visibility.HIDE;

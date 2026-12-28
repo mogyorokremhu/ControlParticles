@@ -17,7 +17,8 @@ public class MainScreen extends BaseScreen {
 		list.addBig(open("Presets", new PresetsScreen(this, options), minecraft));
 		list.addBig(open("Particle categories", new CategoriesScreen(this, options), minecraft));
 		list.addBig(open("Potion & effect particles", new EffectsScreen(this, options), minecraft));
-		list.addBig(open("Walking, breaking & block particles", new WalkingScreen(this, options), minecraft));
+		list.addBig(open("Walking, falling & block particles", new WalkingScreen(this, options), minecraft));
+		list.addBig(open("Mace (slam & wind burst)", new MaceScreen(this, options), minecraft));
 		list.addBig(open("Rain & snow", new WeatherScreen(this, options), minecraft));
 		list.addBig(open("Screen effects (client-side)", new ScreenEffectsScreen(this, options), minecraft));
 		list.addBig(open("Every particle type...", new AllParticlesScreen(this, options), minecraft));

@@ -19,6 +19,13 @@ public class Settings {
 	public Visibility blockBreaking = Visibility.SHOW;
 	public Visibility blockHitting = Visibility.SHOW;
 
+	/** Dust kicked up when an entity lands after a fall. */
+	public Visibility fallParticles = Visibility.SHOW;
+	/** Mace ground slam: the dust ring and the extra landing burst. */
+	public Visibility maceSlam = Visibility.SHOW;
+	/** Wind burst enchantment (and wind charge) gust blast. */
+	public Visibility maceWindBurst = Visibility.SHOW;
+
 	public Visibility rainStreaks = Visibility.SHOW;
 	public Visibility snowStreaks = Visibility.SHOW;
 
@@ -55,6 +62,9 @@ public class Settings {
 		walkingStyle = o.walkingStyle;
 		blockBreaking = o.blockBreaking;
 		blockHitting = o.blockHitting;
+		fallParticles = o.fallParticles;
+		maceSlam = o.maceSlam;
+		maceWindBurst = o.maceWindBurst;
 		rainStreaks = o.rainStreaks;
 		snowStreaks = o.snowStreaks;
 		hideDarkness = o.hideDarkness;
@@ -72,6 +82,9 @@ public class Settings {
 		if (walkingStyle == null) walkingStyle = WalkingStyle.BLOCK;
 		if (blockBreaking == null) blockBreaking = Visibility.SHOW;
 		if (blockHitting == null) blockHitting = Visibility.SHOW;
+		if (fallParticles == null) fallParticles = Visibility.SHOW;
+		if (maceSlam == null) maceSlam = Visibility.SHOW;
+		if (maceWindBurst == null) maceWindBurst = Visibility.SHOW;
 		if (rainStreaks == null) rainStreaks = Visibility.SHOW;
 		if (snowStreaks == null) snowStreaks = Visibility.SHOW;
 		particles.values().removeIf(v -> v == null);
